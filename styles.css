@@ -1,0 +1,28 @@
+body{
+    margin:20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.avatar {
+    width:150px;
+    box-shadow:10px 10px 15px 2px #F7D6E0;
+}
+
+.card {
+    width: 420px;   
+    /* when margin has 2 values, first is top/bottom sconde is left/right
+    when margin has 4 values : top, right, bottom, left */
+    margin: 0 auto;
+    padding:20px;
+    display:flex;
+    justify-content: space-around;
+    text-align: center;
+    color:#EFF7F6;
+    background:#7BDFF2;
+    border-bottom: 5px solid #F2B5D4;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
